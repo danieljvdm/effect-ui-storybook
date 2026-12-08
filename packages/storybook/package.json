@@ -27,7 +27,12 @@
   "sideEffects": [],
   "exports": {
     ".": "./src/index.ts",
-    "./Story": "./src/Story.ts"
+    "./Catalog": "./src/Catalog.ts",
+    "./Controls": "./src/Controls.ts",
+    "./Stage": "./src/Stage.ts",
+    "./Storybook": "./src/Storybook.ts",
+    "./Vite": "./src/Vite.ts",
+    "./vite": "./src/Vite.ts"
   },
   "publishConfig": {
     "access": "public"

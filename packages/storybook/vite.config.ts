@@ -8,7 +8,14 @@ export default defineConfig({
   },
   pack: {
     tsconfig: "tsconfig.build.json",
-    entry: ["src/index.ts", "src/Story.ts"],
+    entry: [
+      "src/index.ts",
+      "src/Catalog.ts",
+      "src/Controls.ts",
+      "src/Stage.ts",
+      "src/Storybook.ts",
+      "src/Vite.ts",
+    ],
     dts: true,
     unbundle: true,
     plugins: [
