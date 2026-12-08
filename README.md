@@ -2,6 +2,12 @@
 
 Minimal, Effect-native component workbench and story explorer built on `effect/ui` with zero external runtime dependencies.
 
+**Live demo:** [storybook.danvdm.com](https://storybook.danvdm.com)
+
+![Effect UI Storybook workbench in light mode showing Schema-driven Controls](docs/screenshots/workbench-light.png)
+
+![Effect UI Storybook workbench in dark mode showing Activity events and live Model snapshot](docs/screenshots/workbench-dark-activity.png)
+
 ## Features
 
 - **`Case` as the story primitive**: Author stories directly with `Case.make` from `effect/ui/testing`. Every case runs identically in `HtmlPlay.fromCase` tests and in the browser workbench.
@@ -60,7 +66,17 @@ Effect.runFork(
 );
 ```
 
-See [packages/storybook/README.md](packages/storybook/README.md) for package API details and [examples/basic](examples/basic) for a runnable example.
+See [packages/storybook/README.md](packages/storybook/README.md) for package API details and [examples/basic](examples/basic) for the runnable demo workspace.
+
+## Deploying the demo
+
+The live demo at [storybook.danvdm.com](https://storybook.danvdm.com) is declared as an Alchemy Cloudflare `Website.StaticSite` stack in [infra/demo.run.ts](infra/demo.run.ts):
+
+```sh
+APP_HOSTNAME=storybook.danvdm.com vp run deploy:demo
+```
+
+Set `ALCHEMY_STATE_WORKER` to reuse an existing Cloudflare Alchemy state store worker.
 
 ## Development
 
