@@ -1,0 +1,84 @@
+{
+  "name": "effect-ui-storybook-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "prepare": "vp config --no-agent --hooks-dir .vite-hooks",
+    "check": "vp check && vp run -r --concurrency-limit 1 check && vp run check:scripts",
+    "check:scripts": "effect-tsgo tsrs --noEmit -p scripts/tsconfig.json",
+    "test": "vp run -r --parallel --concurrency-limit 4 test",
+    "build": "vp run -r build",
+    "ready": "vp run check && vp run test && vp run build"
+  },
+  "devDependencies": {
+    "@effect/platform-bun": "catalog:",
+    "@effect/platform-node": "catalog:",
+    "@effect/tsgo": "catalog:",
+    "@effect/vitest": "catalog:",
+    "@stylistic/eslint-plugin": "5.10.0",
+    "@types/node": "catalog:",
+    "effect": "catalog:",
+    "effect-ui-storybook": "workspace:*",
+    "oxfmt": "0.78.0",
+    "oxlint": "1.93.0",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "overrides": {
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  },
+  "engines": {
+    "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
+  },
+  "packageManager": "bun@1.4.2",
+  "catalog": {
+    "@effect/platform-bun": "4.2.1",
+    "@effect/platform-node": "4.2.1",
+    "@effect/tsgo": "0.73.2",
+    "@effect/vitest": "4.2.0",
+    "@types/node": "26.6.11",
+    "effect": "4.2.1",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vite": "npm:@voidzero-dev/vite-plus-core@1.6.0",
+    "vite-plus": "1.6.0",
+    "vitest": "5.1.0"
+  },
+  "trustedDependencies": [
+    "@effect/tsgo-darwin-arm64",
+    "@effect/tsgo-darwin-x64",
+    "@effect/tsgo-linux-arm",
+    "@effect/tsgo-linux-arm64",
+    "@effect/tsgo-linux-x64",
+    "@effect/tsgo-win32-arm64",
+    "@effect/tsgo-win32-x64",
+    "@typescript/typescript-aix-ppc64",
+    "@typescript/typescript-darwin-arm64",
+    "@typescript/typescript-darwin-x64",
+    "@typescript/typescript-freebsd-arm64",
+    "@typescript/typescript-freebsd-x64",
+    "@typescript/typescript-linux-arm",
+    "@typescript/typescript-linux-arm64",
+    "@typescript/typescript-linux-loong64",
+    "@typescript/typescript-linux-mips64el",
+    "@typescript/typescript-linux-ppc64",
+    "@typescript/typescript-linux-riscv64",
+    "@typescript/typescript-linux-s390x",
+    "@typescript/typescript-linux-x64",
+    "@typescript/typescript-netbsd-arm64",
+    "@typescript/typescript-netbsd-x64",
+    "@typescript/typescript-openbsd-arm64",
+    "@typescript/typescript-openbsd-x64",
+    "@typescript/typescript-sunos-x64",
+    "@typescript/typescript-win32-arm64",
+    "@typescript/typescript-win32-x64",
+    "esbuild"
+  ]
+}

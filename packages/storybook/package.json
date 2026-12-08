@@ -1,0 +1,52 @@
+{
+  "name": "effect-ui-storybook",
+  "version": "0.0.0",
+  "description": "Minimal Effect-native component storybook built on effect/ui.",
+  "keywords": [
+    "effect",
+    "effect-ui",
+    "storybook",
+    "typescript",
+    "ui"
+  ],
+  "homepage": "https://github.com/danieljvdm/effect-ui-storybook#readme",
+  "bugs": {
+    "url": "https://github.com/danieljvdm/effect-ui-storybook/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danieljvdm/effect-ui-storybook.git",
+    "directory": "packages/storybook"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "type": "module",
+  "sideEffects": [],
+  "exports": {
+    ".": "./src/index.ts",
+    "./Story": "./src/Story.ts"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "check": "effect-tsgo tsrs --noEmit -p tsconfig.json",
+    "test": "vp test --run --passWithNoTests"
+  },
+  "devDependencies": {
+    "@effect/platform-bun": "catalog:",
+    "@effect/platform-node": "catalog:",
+    "@effect/vitest": "catalog:",
+    "effect": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "effect": "^4.2.1"
+  }
+}
