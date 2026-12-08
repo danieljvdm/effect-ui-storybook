@@ -36,6 +36,7 @@
           "effect/reactivity",
           "effect/ui"
         ],
+        "allowedExperimentalApis": ["effect/ui"],
         "diagnosticSeverity": {
           "unknownRuleName": "error",
           "catchIfTagToCatchTag": "warning",

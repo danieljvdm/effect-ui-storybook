@@ -1,0 +1,189 @@
+/* Consumer component styles loaded inside the stage iframe via setup. */
+.demo-card {
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(148, 163, 184, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.demo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.demo-badge-sm {
+  padding: 2px 10px;
+  font-size: 12px;
+}
+
+.demo-badge-md {
+  padding: 4px 12px;
+  font-size: 13px;
+}
+
+.demo-badge-lg {
+  padding: 6px 16px;
+  font-size: 15px;
+}
+
+.demo-badge-neutral {
+  background: rgba(148, 163, 184, 0.2);
+  border-color: rgba(148, 163, 184, 0.4);
+}
+
+.demo-badge-accent {
+  background: rgba(37, 99, 235, 0.16);
+  color: #2563eb;
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+.demo-badge-success {
+  background: rgba(5, 150, 105, 0.16);
+  color: #059669;
+  border-color: rgba(5, 150, 105, 0.35);
+}
+
+.demo-badge-warning {
+  background: rgba(217, 119, 6, 0.16);
+  color: #d97706;
+  border-color: rgba(217, 119, 6, 0.35);
+}
+
+.demo-badge-danger {
+  background: rgba(220, 38, 38, 0.16);
+  color: #dc2626;
+  border-color: rgba(220, 38, 38, 0.35);
+}
+
+.demo-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.demo-badge-meta {
+  font-size: 12px;
+  opacity: 0.78;
+}
+
+.demo-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.demo-btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.demo-btn-primary {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.demo-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.demo-input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.demo-alert {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(220, 38, 38, 0.12);
+  color: #dc2626;
+  font-size: 13px;
+}
+
+.demo-status {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(5, 150, 105, 0.12);
+  color: #059669;
+  font-size: 13px;
+}
+
+.demo-tabs-list {
+  display: flex;
+  gap: 6px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+  padding-bottom: 8px;
+}
+
+.demo-tab {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.demo-tab[data-active] {
+  background: rgba(37, 99, 235, 0.16);
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.demo-switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.demo-switch {
+  width: 38px;
+  height: 22px;
+  padding: 2px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  background: rgba(148, 163, 184, 0.25);
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.demo-switch[data-checked] {
+  background: #2563eb;
+  border-color: #2563eb;
+  justify-content: flex-end;
+}
+
+.demo-switch-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #ffffff;
+}
