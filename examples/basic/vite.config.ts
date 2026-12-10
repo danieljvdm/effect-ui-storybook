@@ -7,7 +7,7 @@ export default defineConfig({
       cases: "/src/**/*.cases.ts",
       setup: "/src/styles.css",
       path: "/",
-      title: "Effect UI Basic Storybook",
+      title: "Effect UI Storybook",
     }),
   ],
 });
